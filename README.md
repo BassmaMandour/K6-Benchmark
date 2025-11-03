@@ -60,6 +60,3 @@ This benchmark aims to evaluate the scalability and resilience of the target web
 At **10,000 users**, the application remained stable with fast response times and high success rate.
 
 At **100,000 users**, the application experienced significant delays and higher failure rates, indicating it **couldn’t handle the peak load** efficiently.
-
-
-                                                                                                    By: Bassma Mandour
